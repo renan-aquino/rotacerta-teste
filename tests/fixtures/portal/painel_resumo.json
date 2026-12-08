@@ -1,0 +1,106 @@
+{
+  "por_status": {
+    "em_transferencia": 8,
+    "cancelada": 158,
+    "entregue": 2514,
+    "aguardando_coleta": 12,
+    "devolvida": 178,
+    "coletada": 7,
+    "em_rota_entrega": 11
+  },
+  "entregues_hoje": 245,
+  "por_dia": [
+    {
+      "dia": "2026-11-24",
+      "criadas": 19,
+      "entregues": 17
+    },
+    {
+      "dia": "2026-11-25",
+      "criadas": 25,
+      "entregues": 14
+    },
+    {
+      "dia": "2026-11-26",
+      "criadas": 23,
+      "entregues": 17
+    },
+    {
+      "dia": "2026-11-27",
+      "criadas": 22,
+      "entregues": 18
+    },
+    {
+      "dia": "2026-11-28",
+      "criadas": 17,
+      "entregues": 21
+    },
+    {
+      "dia": "2026-11-29",
+      "criadas": 21,
+      "entregues": 23
+    },
+    {
+      "dia": "2026-11-30",
+      "criadas": 18,
+      "entregues": 17
+    },
+    {
+      "dia": "2026-12-01",
+      "criadas": 18,
+      "entregues": 18
+    },
+    {
+      "dia": "2026-12-02",
+      "criadas": 14,
+      "entregues": 12
+    },
+    {
+      "dia": "2026-12-03",
+      "criadas": 128,
+      "entregues": 141
+    },
+    {
+      "dia": "2026-12-04",
+      "criadas": 415,
+      "entregues": 376
+    },
+    {
+      "dia": "2026-12-05",
+      "criadas": 447,
+      "entregues": 370
+    },
+    {
+      "dia": "2026-12-06",
+      "criadas": 427,
+      "entregues": 385
+    },
+    {
+      "dia": "2026-12-07",
+      "criadas": 284,
+      "entregues": 245
+    }
+  ],
+  "indicadores": {
+    "pontualidade": 0.962,
+    "em_transito": 26,
+    "atrasadas": 0,
+    "tempo_medio_dias": 0.8
+  },
+  "por_uf": {
+    "AP": 2,
+    "CE": 1,
+    "ES": 1,
+    "GO": 1,
+    "MA": 1,
+    "MG": 5,
+    "MS": 1,
+    "PA": 2,
+    "PB": 1,
+    "PI": 1,
+    "PR": 5,
+    "RN": 1,
+    "RS": 1,
+    "SP": 3
+  }
+}

@@ -1,0 +1,55 @@
+# docker compose up --build   (after: cp .env.example .env, fill ROTACERTA_* credentials)
+# WARNING: after the portal closes, the `pgdata` volume is the only copy of the data.
+#          Never run `docker compose down -v` then.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rotacerta}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rotacerta}
+      POSTGRES_DB: ${POSTGRES_DB:-rotacerta}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/migrations:/docker-entrypoint-initdb.d:ro   # every *.sql (001, 002, ...) in name order, on an empty volume
+    healthcheck:
+      # -h localhost: test TCP, not the unix socket. During first-time init the image runs a socket-only server,
+      # so a socket check could pass before the real server accepts the TCP connections the other services use.
+      test: ["CMD-SHELL", "pg_isready -h localhost -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  collector:
+    build: .
+    command: ["python", "-m", "app.collector.main"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-rotacerta}:${POSTGRES_PASSWORD:-rotacerta}@db:5432/${POSTGRES_DB:-rotacerta}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    stop_grace_period: 30s   # SIGTERM -> finish the current page (20 s grace) -> exit
+
+  api:
+    build: .
+    command: ["uvicorn", "app.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-rotacerta}:${POSTGRES_PASSWORD:-rotacerta}@db:5432/${POSTGRES_DB:-rotacerta}
+      POLL_INTERVAL_SECONDS: ${POLL_INTERVAL_SECONDS:-30}      # the `stale` threshold is 3 polls
+      SWEEP_INTERVAL_SECONDS: ${SWEEP_INTERVAL_SECONDS:-1800}
+    ports:
+      - "127.0.0.1:8000:8000"   # local only: the UI serves recipient names without authentication
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/healthz', timeout=3).status == 200 else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  pgdata:

@@ -1,0 +1,158 @@
+{
+  "itens": [
+    {
+      "codigo_rastreio": "RCUOPLN438CC",
+      "nota_fiscal": "946785",
+      "pedido_cliente": "PED-453376",
+      "destinatario": {
+        "nome": "Comercial Vargas ME",
+        "cidade": "Maceió",
+        "uf": "AL"
+      },
+      "origem": {
+        "cidade": "Contagem",
+        "uf": "MG"
+      },
+      "peso_kg": 25.91,
+      "volumes": 1,
+      "valor_mercadoria": 22080.69,
+      "valor_frete": 683.15,
+      "status": "entregue",
+      "previsao_entrega": "2026-12-12",
+      "entregue_em": "2026-12-07T00:06:34-03:00",
+      "criado_em": "2026-12-06T19:33:25-03:00",
+      "atualizado_em": "2026-12-07T00:06:34-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_realizada",
+        "descricao": "Entrega realizada com sucesso",
+        "local": "Maceió/AL",
+        "ocorrido_em": "2026-12-07T00:06:34-03:00"
+      },
+      "canal_venda": "televendas"
+    },
+    {
+      "codigo_rastreio": "RC5U3IYL9ILG",
+      "nota_fiscal": "935639",
+      "pedido_cliente": "PED-795677",
+      "destinatario": {
+        "nome": "Supermercado Rezende Ltda.",
+        "cidade": "Campina Grande",
+        "uf": "PB"
+      },
+      "origem": {
+        "cidade": "Goiânia",
+        "uf": "GO"
+      },
+      "peso_kg": 696.05,
+      "volumes": 19,
+      "valor_mercadoria": 7125.53,
+      "valor_frete": 770.61,
+      "status": "entregue",
+      "previsao_entrega": "2026-12-12",
+      "entregue_em": "2026-12-07T00:14:18-03:00",
+      "criado_em": "2026-12-06T18:50:47-03:00",
+      "atualizado_em": "2026-12-07T00:14:18-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_realizada",
+        "descricao": "Entrega realizada com sucesso",
+        "local": "Campina Grande/PB",
+        "ocorrido_em": "2026-12-07T00:14:18-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RC5YX4L0XTK5",
+      "nota_fiscal": "178867",
+      "pedido_cliente": "PED-136433",
+      "destinatario": {
+        "nome": "Distribuidora Pires Ltda.",
+        "cidade": "Ponta Grossa",
+        "uf": "PR"
+      },
+      "origem": {
+        "cidade": "Recife",
+        "uf": "PE"
+      },
+      "peso_kg": 447.33,
+      "volumes": 6,
+      "valor_mercadoria": 4685.85,
+      "valor_frete": 498.44,
+      "status": "cancelada",
+      "previsao_entrega": "2026-12-12",
+      "entregue_em": null,
+      "criado_em": "2026-12-06T23:45:30-03:00",
+      "atualizado_em": "2026-12-07T00:18:27-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "cancelamento",
+        "descricao": "Entrega cancelada a pedido do embarcador",
+        "local": "Unidade Recife/PE",
+        "ocorrido_em": "2026-12-07T00:18:27-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RC4YOJYAGWYF",
+      "nota_fiscal": "247367",
+      "pedido_cliente": "PED-714324",
+      "destinatario": {
+        "nome": "Casa Souza EIRELI",
+        "cidade": "Ribeirão Preto",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Recife",
+        "uf": "PE"
+      },
+      "peso_kg": 797.43,
+      "volumes": 27,
+      "valor_mercadoria": 49645.71,
+      "valor_frete": 2127.32,
+      "status": "entregue",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": "2026-12-07T00:22:44-03:00",
+      "criado_em": "2026-12-06T19:21:42-03:00",
+      "atualizado_em": "2026-12-07T00:22:44-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_realizada",
+        "descricao": "Entrega realizada com sucesso",
+        "local": "Ribeirão Preto/SP",
+        "ocorrido_em": "2026-12-07T00:22:44-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RCZE7H7GM2K5",
+      "nota_fiscal": "833806",
+      "pedido_cliente": "PED-633310",
+      "destinatario": {
+        "nome": "Loja Barros Ltda.",
+        "cidade": "Vitória da Conquista",
+        "uf": "BA"
+      },
+      "origem": {
+        "cidade": "Guarulhos",
+        "uf": "SP"
+      },
+      "peso_kg": 38.5,
+      "volumes": 20,
+      "valor_mercadoria": 57889.18,
+      "valor_frete": 1767.48,
+      "status": "entregue",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": "2026-12-07T00:32:43-03:00",
+      "criado_em": "2026-12-06T19:38:24-03:00",
+      "atualizado_em": "2026-12-07T00:32:43-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_realizada",
+        "descricao": "Entrega realizada com sucesso",
+        "local": "Vitória da Conquista/BA",
+        "ocorrido_em": "2026-12-07T00:32:43-03:00"
+      },
+      "canal_venda": "representante"
+    }
+  ],
+  "pagina": 1,
+  "por_pagina": 5,
+  "total": 317,
+  "total_paginas": 64
+}

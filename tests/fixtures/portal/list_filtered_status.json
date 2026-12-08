@@ -1,0 +1,158 @@
+{
+  "itens": [
+    {
+      "codigo_rastreio": "RCNPE0IIS4S9",
+      "nota_fiscal": "588557",
+      "pedido_cliente": "PED-308771",
+      "destinatario": {
+        "nome": "Materiais de Construção Caldeira Ltda.",
+        "cidade": "Bauru",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      "peso_kg": 125.97,
+      "volumes": 16,
+      "valor_mercadoria": 17305.53,
+      "valor_frete": 619.94,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:02:43-03:00",
+      "atualizado_em": "2026-12-07T17:06:07-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Bauru/SP",
+        "ocorrido_em": "2026-12-07T17:06:07-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RC8P39VKT5VN",
+      "nota_fiscal": "231372",
+      "pedido_cliente": "PED-815222",
+      "destinatario": {
+        "nome": "Drogaria Jesus ME",
+        "cidade": "Londrina",
+        "uf": "PR"
+      },
+      "origem": {
+        "cidade": "Goiânia",
+        "uf": "GO"
+      },
+      "peso_kg": 463.78,
+      "volumes": 21,
+      "valor_mercadoria": 45695.21,
+      "valor_frete": 1741.88,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T15:59:42-03:00",
+      "atualizado_em": "2026-12-07T17:03:45-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Londrina/PR",
+        "ocorrido_em": "2026-12-07T17:03:45-03:00"
+      },
+      "canal_venda": "televendas"
+    },
+    {
+      "codigo_rastreio": "RCF5JVP09D54",
+      "nota_fiscal": "409574",
+      "pedido_cliente": "PED-309249",
+      "destinatario": {
+        "nome": "Casa Rios S.A.",
+        "cidade": "Mossoró",
+        "uf": "RN"
+      },
+      "origem": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      },
+      "peso_kg": 317.17,
+      "volumes": 1,
+      "valor_mercadoria": 22270.85,
+      "valor_frete": 921.86,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-10",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T15:59:39-03:00",
+      "atualizado_em": "2026-12-07T17:02:55-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Mossoró/RN",
+        "ocorrido_em": "2026-12-07T17:02:55-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RCUSOIFJJ0B7",
+      "nota_fiscal": "658750",
+      "pedido_cliente": "PED-343179",
+      "destinatario": {
+        "nome": "Supermercado Vargas S.A.",
+        "cidade": "Fortaleza",
+        "uf": "CE"
+      },
+      "origem": {
+        "cidade": "Guarulhos",
+        "uf": "SP"
+      },
+      "peso_kg": 295.93,
+      "volumes": 20,
+      "valor_mercadoria": 3132.57,
+      "valor_frete": 330.72,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T15:59:00-03:00",
+      "atualizado_em": "2026-12-07T17:03:53-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Fortaleza/CE",
+        "ocorrido_em": "2026-12-07T17:03:53-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RC0KTNUWZ1RE",
+      "nota_fiscal": "59623",
+      "pedido_cliente": "PED-946552",
+      "destinatario": {
+        "nome": "Empório Silveira Ltda.",
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Goiânia",
+        "uf": "GO"
+      },
+      "peso_kg": 355.84,
+      "volumes": 15,
+      "valor_mercadoria": 22226.81,
+      "valor_frete": 951.48,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T15:56:36-03:00",
+      "atualizado_em": "2026-12-07T17:01:06-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Campinas/SP",
+        "ocorrido_em": "2026-12-07T17:01:06-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    }
+  ],
+  "pagina": 1,
+  "por_pagina": 5,
+  "total": 10,
+  "total_paginas": 2
+}

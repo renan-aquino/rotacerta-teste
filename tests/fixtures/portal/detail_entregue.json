@@ -1,0 +1,62 @@
+{
+  "codigo_rastreio": "RCKC4AOKAVBD",
+  "nota_fiscal": "125852",
+  "pedido_cliente": "PED-861713",
+  "destinatario": {
+    "nome": "Farmácia da Cunha Ltda.",
+    "cidade": "João Pessoa",
+    "uf": "PB"
+  },
+  "origem": {
+    "cidade": "Belo Horizonte",
+    "uf": "MG"
+  },
+  "peso_kg": 504.16,
+  "volumes": 14,
+  "valor_mercadoria": 36542.46,
+  "valor_frete": 1499.6,
+  "status": "entregue",
+  "previsao_entrega": "2026-12-13",
+  "entregue_em": "2026-12-07T17:07:52-03:00",
+  "criado_em": "2026-12-07T15:43:15-03:00",
+  "atualizado_em": "2026-12-07T17:07:52-03:00",
+  "ultima_ocorrencia": {
+    "tipo": "entrega_realizada",
+    "descricao": "Entrega realizada com sucesso",
+    "local": "João Pessoa/PB",
+    "ocorrido_em": "2026-12-07T17:07:52-03:00"
+  },
+  "canal_venda": "marketplace",
+  "ocorrencias": [
+    {
+      "tipo": "entrega_registrada",
+      "descricao": "Entrega registrada no sistema da transportadora",
+      "local": "Unidade Belo Horizonte/MG",
+      "ocorrido_em": "2026-12-07T15:43:15-03:00"
+    },
+    {
+      "tipo": "coleta_realizada",
+      "descricao": "Coleta realizada no remetente",
+      "local": "Unidade Belo Horizonte/MG",
+      "ocorrido_em": "2026-12-07T16:04:10-03:00"
+    },
+    {
+      "tipo": "saida_filial",
+      "descricao": "Objeto em transferência para a unidade de destino",
+      "local": "Unidade Belo Horizonte/MG",
+      "ocorrido_em": "2026-12-07T16:25:14-03:00"
+    },
+    {
+      "tipo": "saiu_para_entrega",
+      "descricao": "Objeto saiu para entrega ao destinatário",
+      "local": "João Pessoa/PB",
+      "ocorrido_em": "2026-12-07T16:46:16-03:00"
+    },
+    {
+      "tipo": "entrega_realizada",
+      "descricao": "Entrega realizada com sucesso",
+      "local": "João Pessoa/PB",
+      "ocorrido_em": "2026-12-07T17:07:52-03:00"
+    }
+  ]
+}

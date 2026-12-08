@@ -1,0 +1,158 @@
+{
+  "itens": [
+    {
+      "codigo_rastreio": "RC80QN4JC76M",
+      "nota_fiscal": "876530",
+      "pedido_cliente": "PED-915467",
+      "destinatario": {
+        "nome": "Materiais de Construção Sá Ltda.",
+        "cidade": "Sorocaba",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      },
+      "peso_kg": 24.2,
+      "volumes": 4,
+      "valor_mercadoria": 3898.14,
+      "valor_frete": 136.3,
+      "status": "aguardando_coleta",
+      "previsao_entrega": "2026-12-14",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T17:07:23-03:00",
+      "atualizado_em": "2026-12-07T17:07:23-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_registrada",
+        "descricao": "Entrega registrada no sistema da transportadora",
+        "local": "Unidade Curitiba/PR",
+        "ocorrido_em": "2026-12-07T17:07:23-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RCC4LCN3W5J3",
+      "nota_fiscal": "730838",
+      "pedido_cliente": "PED-190241",
+      "destinatario": {
+        "nome": "Casa Moreira Ltda.",
+        "cidade": "Osasco",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      "peso_kg": 788.34,
+      "volumes": 27,
+      "valor_mercadoria": 21084.87,
+      "valor_frete": 1263.22,
+      "status": "aguardando_coleta",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:50:49-03:00",
+      "atualizado_em": "2026-12-07T16:50:49-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_registrada",
+        "descricao": "Entrega registrada no sistema da transportadora",
+        "local": "Unidade Campinas/SP",
+        "ocorrido_em": "2026-12-07T16:50:49-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RCL3DIX2GXXH",
+      "nota_fiscal": "112741",
+      "pedido_cliente": "PED-723612",
+      "destinatario": {
+        "nome": "Mercado Cassiano Ltda.",
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Recife",
+        "uf": "PE"
+      },
+      "peso_kg": 103.09,
+      "volumes": 29,
+      "valor_mercadoria": 4192.82,
+      "valor_frete": 208.26,
+      "status": "em_transferencia",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:21:52-03:00",
+      "atualizado_em": "2026-12-07T17:04:15-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saida_filial",
+        "descricao": "Objeto em transferência para a unidade de destino",
+        "local": "Unidade Recife/PE",
+        "ocorrido_em": "2026-12-07T17:04:15-03:00"
+      },
+      "canal_venda": "marketplace"
+    },
+    {
+      "codigo_rastreio": "RCNPE0IIS4S9",
+      "nota_fiscal": "588557",
+      "pedido_cliente": "PED-308771",
+      "destinatario": {
+        "nome": "Materiais de Construção Caldeira Ltda.",
+        "cidade": "Bauru",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      "peso_kg": 125.97,
+      "volumes": 16,
+      "valor_mercadoria": 17305.53,
+      "valor_frete": 619.94,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:02:43-03:00",
+      "atualizado_em": "2026-12-07T17:06:07-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Bauru/SP",
+        "ocorrido_em": "2026-12-07T17:06:07-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RC0KTNUWZ1RE",
+      "nota_fiscal": "59623",
+      "pedido_cliente": "PED-946552",
+      "destinatario": {
+        "nome": "Empório Silveira Ltda.",
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Goiânia",
+        "uf": "GO"
+      },
+      "peso_kg": 355.84,
+      "volumes": 15,
+      "valor_mercadoria": 22226.81,
+      "valor_frete": 951.48,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T15:56:36-03:00",
+      "atualizado_em": "2026-12-07T17:01:06-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Campinas/SP",
+        "ocorrido_em": "2026-12-07T17:01:06-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    }
+  ],
+  "pagina": 1,
+  "por_pagina": 5,
+  "total": 448,
+  "total_paginas": 90
+}

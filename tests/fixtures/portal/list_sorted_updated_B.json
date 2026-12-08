@@ -1,0 +1,608 @@
+{
+  "itens": [
+    {
+      "codigo_rastreio": "RC3FUD1YFPO9",
+      "nota_fiscal": "613897",
+      "pedido_cliente": "PED-467798",
+      "destinatario": {
+        "nome": "Empório da Luz Ltda.",
+        "cidade": "Campina Grande",
+        "uf": "PB"
+      },
+      "origem": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      },
+      "peso_kg": 340.28,
+      "volumes": 19,
+      "valor_mercadoria": 208.14,
+      "valor_frete": 278.47,
+      "status": "aguardando_coleta",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T17:10:38-03:00",
+      "atualizado_em": "2026-12-07T17:10:38-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_registrada",
+        "descricao": "Entrega registrada no sistema da transportadora",
+        "local": "Unidade Curitiba/PR",
+        "ocorrido_em": "2026-12-07T17:10:38-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RC3SS60QAL0M",
+      "nota_fiscal": "875685",
+      "pedido_cliente": "PED-518937",
+      "destinatario": {
+        "nome": "Materiais de Construção da Costa ME",
+        "cidade": "Macapá",
+        "uf": "AP"
+      },
+      "origem": {
+        "cidade": "Goiânia",
+        "uf": "GO"
+      },
+      "peso_kg": 464.14,
+      "volumes": 17,
+      "valor_mercadoria": 26319.77,
+      "valor_frete": 1160.91,
+      "status": "em_transferencia",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:26:25-03:00",
+      "atualizado_em": "2026-12-07T17:10:17-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saida_filial",
+        "descricao": "Objeto em transferência para a unidade de destino",
+        "local": "Unidade Goiânia/GO",
+        "ocorrido_em": "2026-12-07T17:10:17-03:00"
+      },
+      "canal_venda": "televendas"
+    },
+    {
+      "codigo_rastreio": "RC7EU2HTLLRM",
+      "nota_fiscal": "590258",
+      "pedido_cliente": "PED-539270",
+      "destinatario": {
+        "nome": "Distribuidora Rodrigues Ltda.",
+        "cidade": "Montes Claros",
+        "uf": "MG"
+      },
+      "origem": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      },
+      "peso_kg": 501.9,
+      "volumes": 9,
+      "valor_mercadoria": 21085.92,
+      "valor_frete": 1034.1,
+      "status": "aguardando_coleta",
+      "previsao_entrega": "2026-12-10",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T17:09:58-03:00",
+      "atualizado_em": "2026-12-07T17:09:58-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_registrada",
+        "descricao": "Entrega registrada no sistema da transportadora",
+        "local": "Unidade Belo Horizonte/MG",
+        "ocorrido_em": "2026-12-07T17:09:58-03:00"
+      },
+      "canal_venda": "marketplace"
+    },
+    {
+      "codigo_rastreio": "RCBSUFMVCUJH",
+      "nota_fiscal": "687085",
+      "pedido_cliente": "PED-897155",
+      "destinatario": {
+        "nome": "Comercial da Cruz EIRELI",
+        "cidade": "Caxias do Sul",
+        "uf": "RS"
+      },
+      "origem": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      },
+      "peso_kg": 683.66,
+      "volumes": 25,
+      "valor_mercadoria": 36577.21,
+      "valor_frete": 1644.24,
+      "status": "entregue",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": "2026-12-07T17:08:40-03:00",
+      "criado_em": "2026-12-07T15:43:14-03:00",
+      "atualizado_em": "2026-12-07T17:08:40-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_realizada",
+        "descricao": "Entrega realizada com sucesso",
+        "local": "Caxias do Sul/RS",
+        "ocorrido_em": "2026-12-07T17:08:40-03:00"
+      },
+      "canal_venda": "marketplace"
+    },
+    {
+      "codigo_rastreio": "RCIHHKI6AD0V",
+      "nota_fiscal": "581184",
+      "pedido_cliente": "PED-376745",
+      "destinatario": {
+        "nome": "Supermercado Garcia ME",
+        "cidade": "Maringá",
+        "uf": "PR"
+      },
+      "origem": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      },
+      "peso_kg": 332.3,
+      "volumes": 5,
+      "valor_mercadoria": 18528.78,
+      "valor_frete": 821.7,
+      "status": "entregue",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": "2026-12-07T17:08:17-03:00",
+      "criado_em": "2026-12-07T15:44:54-03:00",
+      "atualizado_em": "2026-12-07T17:08:17-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_realizada",
+        "descricao": "Entrega realizada com sucesso",
+        "local": "Maringá/PR",
+        "ocorrido_em": "2026-12-07T17:08:17-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RCS4LUMHSOAS",
+      "nota_fiscal": "670616",
+      "pedido_cliente": "PED-702939",
+      "destinatario": {
+        "nome": "Comercial Caldeira ME",
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      },
+      "origem": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      },
+      "peso_kg": 82.49,
+      "volumes": 22,
+      "valor_mercadoria": 48001.42,
+      "valor_frete": 1506.03,
+      "status": "entregue",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": "2026-12-07T17:08:12-03:00",
+      "criado_em": "2026-12-07T15:42:29-03:00",
+      "atualizado_em": "2026-12-07T17:08:12-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_realizada",
+        "descricao": "Entrega realizada com sucesso",
+        "local": "Belo Horizonte/MG",
+        "ocorrido_em": "2026-12-07T17:08:12-03:00"
+      },
+      "canal_venda": "televendas"
+    },
+    {
+      "codigo_rastreio": "RCKC4AOKAVBD",
+      "nota_fiscal": "125852",
+      "pedido_cliente": "PED-861713",
+      "destinatario": {
+        "nome": "Farmácia da Cunha Ltda.",
+        "cidade": "João Pessoa",
+        "uf": "PB"
+      },
+      "origem": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      },
+      "peso_kg": 504.16,
+      "volumes": 14,
+      "valor_mercadoria": 36542.46,
+      "valor_frete": 1499.6,
+      "status": "entregue",
+      "previsao_entrega": "2026-12-13",
+      "entregue_em": "2026-12-07T17:07:52-03:00",
+      "criado_em": "2026-12-07T15:43:15-03:00",
+      "atualizado_em": "2026-12-07T17:07:52-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_realizada",
+        "descricao": "Entrega realizada com sucesso",
+        "local": "João Pessoa/PB",
+        "ocorrido_em": "2026-12-07T17:07:52-03:00"
+      },
+      "canal_venda": "marketplace"
+    },
+    {
+      "codigo_rastreio": "RC80QN4JC76M",
+      "nota_fiscal": "876530",
+      "pedido_cliente": "PED-915467",
+      "destinatario": {
+        "nome": "Materiais de Construção Sá Ltda.",
+        "cidade": "Sorocaba",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      },
+      "peso_kg": 24.2,
+      "volumes": 4,
+      "valor_mercadoria": 3898.14,
+      "valor_frete": 136.3,
+      "status": "aguardando_coleta",
+      "previsao_entrega": "2026-12-14",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T17:07:23-03:00",
+      "atualizado_em": "2026-12-07T17:07:23-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_registrada",
+        "descricao": "Entrega registrada no sistema da transportadora",
+        "local": "Unidade Curitiba/PR",
+        "ocorrido_em": "2026-12-07T17:07:23-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RCDG4O3QZ78Y",
+      "nota_fiscal": "683085",
+      "pedido_cliente": "PED-739433",
+      "destinatario": {
+        "nome": "Distribuidora Dias Ltda.",
+        "cidade": "Santarém",
+        "uf": "PA"
+      },
+      "origem": {
+        "cidade": "Guarulhos",
+        "uf": "SP"
+      },
+      "peso_kg": 257.83,
+      "volumes": 8,
+      "valor_mercadoria": 21934.59,
+      "valor_frete": 864.3,
+      "status": "coletada",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:46:58-03:00",
+      "atualizado_em": "2026-12-07T17:07:14-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "coleta_realizada",
+        "descricao": "Coleta realizada no remetente",
+        "local": "Unidade Guarulhos/SP",
+        "ocorrido_em": "2026-12-07T17:07:14-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RCP1SEU7841N",
+      "nota_fiscal": "912565",
+      "pedido_cliente": "PED-617323",
+      "destinatario": {
+        "nome": "Drogaria Rezende EIRELI",
+        "cidade": "Vitória",
+        "uf": "ES"
+      },
+      "origem": {
+        "cidade": "Goiânia",
+        "uf": "GO"
+      },
+      "peso_kg": 653.73,
+      "volumes": 11,
+      "valor_mercadoria": 6943.25,
+      "valor_frete": 731.28,
+      "status": "coletada",
+      "previsao_entrega": "2026-12-10",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:45:43-03:00",
+      "atualizado_em": "2026-12-07T17:06:38-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "coleta_realizada",
+        "descricao": "Coleta realizada no remetente",
+        "local": "Unidade Goiânia/GO",
+        "ocorrido_em": "2026-12-07T17:06:38-03:00"
+      },
+      "canal_venda": "televendas"
+    },
+    {
+      "codigo_rastreio": "RCNPE0IIS4S9",
+      "nota_fiscal": "588557",
+      "pedido_cliente": "PED-308771",
+      "destinatario": {
+        "nome": "Materiais de Construção Caldeira Ltda.",
+        "cidade": "Bauru",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      "peso_kg": 125.97,
+      "volumes": 16,
+      "valor_mercadoria": 17305.53,
+      "valor_frete": 619.94,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:02:43-03:00",
+      "atualizado_em": "2026-12-07T17:06:07-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Bauru/SP",
+        "ocorrido_em": "2026-12-07T17:06:07-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RCDQEELP83XV",
+      "nota_fiscal": "560040",
+      "pedido_cliente": "PED-378028",
+      "destinatario": {
+        "nome": "Loja Santos Ltda.",
+        "cidade": "Maceió",
+        "uf": "AL"
+      },
+      "origem": {
+        "cidade": "Contagem",
+        "uf": "MG"
+      },
+      "peso_kg": 185.97,
+      "volumes": 28,
+      "valor_mercadoria": 18714.07,
+      "valor_frete": 710.2,
+      "status": "aguardando_coleta",
+      "previsao_entrega": "2026-12-14",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T17:05:59-03:00",
+      "atualizado_em": "2026-12-07T17:05:59-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_registrada",
+        "descricao": "Entrega registrada no sistema da transportadora",
+        "local": "Unidade Contagem/MG",
+        "ocorrido_em": "2026-12-07T17:05:59-03:00"
+      },
+      "canal_venda": "televendas"
+    },
+    {
+      "codigo_rastreio": "RCIM5YT87SH6",
+      "nota_fiscal": "26829",
+      "pedido_cliente": "PED-743938",
+      "destinatario": {
+        "nome": "Magazine Aragão EIRELI",
+        "cidade": "São Luís",
+        "uf": "MA"
+      },
+      "origem": {
+        "cidade": "Recife",
+        "uf": "PE"
+      },
+      "peso_kg": 252.1,
+      "volumes": 23,
+      "valor_mercadoria": 12237.09,
+      "valor_frete": 568.79,
+      "status": "aguardando_coleta",
+      "previsao_entrega": "2026-12-12",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T17:05:58-03:00",
+      "atualizado_em": "2026-12-07T17:05:58-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_registrada",
+        "descricao": "Entrega registrada no sistema da transportadora",
+        "local": "Unidade Recife/PE",
+        "ocorrido_em": "2026-12-07T17:05:58-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RC4AH24NADS2",
+      "nota_fiscal": "476539",
+      "pedido_cliente": "PED-218129",
+      "destinatario": {
+        "nome": "Distribuidora Barbosa Ltda.",
+        "cidade": "Londrina",
+        "uf": "PR"
+      },
+      "origem": {
+        "cidade": "Goiânia",
+        "uf": "GO"
+      },
+      "peso_kg": 109.83,
+      "volumes": 5,
+      "valor_mercadoria": 48750.24,
+      "valor_frete": 1550.37,
+      "status": "aguardando_coleta",
+      "previsao_entrega": "2026-12-13",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T17:05:11-03:00",
+      "atualizado_em": "2026-12-07T17:05:11-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "entrega_registrada",
+        "descricao": "Entrega registrada no sistema da transportadora",
+        "local": "Unidade Goiânia/GO",
+        "ocorrido_em": "2026-12-07T17:05:11-03:00"
+      },
+      "canal_venda": "marketplace"
+    },
+    {
+      "codigo_rastreio": "RC6SKG4AUQO8",
+      "nota_fiscal": "826725",
+      "pedido_cliente": "PED-748278",
+      "destinatario": {
+        "nome": "Comercial Sampaio ME",
+        "cidade": "Belém",
+        "uf": "PA"
+      },
+      "origem": {
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      "peso_kg": 763.26,
+      "volumes": 27,
+      "valor_mercadoria": 28626.25,
+      "valor_frete": 1469.4,
+      "status": "em_transferencia",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:23:24-03:00",
+      "atualizado_em": "2026-12-07T17:05:04-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saida_filial",
+        "descricao": "Objeto em transferência para a unidade de destino",
+        "local": "Unidade Campinas/SP",
+        "ocorrido_em": "2026-12-07T17:05:04-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RCTNKGOUZYE4",
+      "nota_fiscal": "560635",
+      "pedido_cliente": "PED-825797",
+      "destinatario": {
+        "nome": "Comercial Farias S.A.",
+        "cidade": "Teresina",
+        "uf": "PI"
+      },
+      "origem": {
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      "peso_kg": 123.56,
+      "volumes": 21,
+      "valor_mercadoria": 46503.63,
+      "valor_frete": 1493.96,
+      "status": "em_transferencia",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:21:47-03:00",
+      "atualizado_em": "2026-12-07T17:04:47-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saida_filial",
+        "descricao": "Objeto em transferência para a unidade de destino",
+        "local": "Unidade Campinas/SP",
+        "ocorrido_em": "2026-12-07T17:04:47-03:00"
+      },
+      "canal_venda": "representante"
+    },
+    {
+      "codigo_rastreio": "RCYUPT9BT7XD",
+      "nota_fiscal": "956198",
+      "pedido_cliente": "PED-363173",
+      "destinatario": {
+        "nome": "Mercado Castro Ltda.",
+        "cidade": "Campo Grande",
+        "uf": "MS"
+      },
+      "origem": {
+        "cidade": "Joinville",
+        "uf": "SC"
+      },
+      "peso_kg": 277.08,
+      "volumes": 7,
+      "valor_mercadoria": 34239.69,
+      "valor_frete": 1248.85,
+      "status": "em_transferencia",
+      "previsao_entrega": "2026-12-14",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:21:34-03:00",
+      "atualizado_em": "2026-12-07T17:04:39-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saida_filial",
+        "descricao": "Objeto em transferência para a unidade de destino",
+        "local": "Unidade Joinville/SC",
+        "ocorrido_em": "2026-12-07T17:04:39-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RCL3DIX2GXXH",
+      "nota_fiscal": "112741",
+      "pedido_cliente": "PED-723612",
+      "destinatario": {
+        "nome": "Mercado Cassiano Ltda.",
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      },
+      "origem": {
+        "cidade": "Recife",
+        "uf": "PE"
+      },
+      "peso_kg": 103.09,
+      "volumes": 29,
+      "valor_mercadoria": 4192.82,
+      "valor_frete": 208.26,
+      "status": "em_transferencia",
+      "previsao_entrega": "2026-12-11",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T16:21:52-03:00",
+      "atualizado_em": "2026-12-07T17:04:15-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saida_filial",
+        "descricao": "Objeto em transferência para a unidade de destino",
+        "local": "Unidade Recife/PE",
+        "ocorrido_em": "2026-12-07T17:04:15-03:00"
+      },
+      "canal_venda": "marketplace"
+    },
+    {
+      "codigo_rastreio": "RCUSOIFJJ0B7",
+      "nota_fiscal": "658750",
+      "pedido_cliente": "PED-343179",
+      "destinatario": {
+        "nome": "Supermercado Vargas S.A.",
+        "cidade": "Fortaleza",
+        "uf": "CE"
+      },
+      "origem": {
+        "cidade": "Guarulhos",
+        "uf": "SP"
+      },
+      "peso_kg": 295.93,
+      "volumes": 20,
+      "valor_mercadoria": 3132.57,
+      "valor_frete": 330.72,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T15:59:00-03:00",
+      "atualizado_em": "2026-12-07T17:03:53-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Fortaleza/CE",
+        "ocorrido_em": "2026-12-07T17:03:53-03:00"
+      },
+      "canal_venda": "loja_virtual"
+    },
+    {
+      "codigo_rastreio": "RC8P39VKT5VN",
+      "nota_fiscal": "231372",
+      "pedido_cliente": "PED-815222",
+      "destinatario": {
+        "nome": "Drogaria Jesus ME",
+        "cidade": "Londrina",
+        "uf": "PR"
+      },
+      "origem": {
+        "cidade": "Goiânia",
+        "uf": "GO"
+      },
+      "peso_kg": 463.78,
+      "volumes": 21,
+      "valor_mercadoria": 45695.21,
+      "valor_frete": 1741.88,
+      "status": "em_rota_entrega",
+      "previsao_entrega": "2026-12-09",
+      "entregue_em": null,
+      "criado_em": "2026-12-07T15:59:42-03:00",
+      "atualizado_em": "2026-12-07T17:03:45-03:00",
+      "ultima_ocorrencia": {
+        "tipo": "saiu_para_entrega",
+        "descricao": "Objeto saiu para entrega ao destinatário",
+        "local": "Londrina/PR",
+        "ocorrido_em": "2026-12-07T17:03:45-03:00"
+      },
+      "canal_venda": "televendas"
+    }
+  ],
+  "pagina": 1,
+  "por_pagina": 20,
+  "total": 2891,
+  "total_paginas": 145
+}

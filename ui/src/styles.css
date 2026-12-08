@@ -1,0 +1,27 @@
+:root { font-family: system-ui, "Segoe UI", Roboto, sans-serif; font-size: 18px; color: #111827; background: #f9fafb; }
+body { margin: 0; }
+main { max-width: 1280px; margin: 0 auto; padding: 1rem 1.5rem 3rem; }
+a { color: #1d4ed8; }
+.top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; padding: .75rem 1.5rem; background: #111827; color: #fff; }
+.brand { color: #fff; font-weight: 700; font-size: 1.2rem; text-decoration: none; }
+.sync { padding: .3rem .7rem; border-radius: 999px; background: #374151; font-size: .9rem; }
+.sync.ok { background: #166534; } .sync.warn { background: #b45309; } .sync.bad { background: #991b1b; }
+.filters { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin: 1rem 0; }
+.filters input, .filters select, button { font-size: 1rem; padding: .4rem .6rem; }
+.filters input { width: 20rem; }
+.grow { flex: 1; }
+.muted { color: #6b7280; font-size: .9rem; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+th { background: #f3f4f6; }
+.badge { display: inline-block; padding: .15rem .6rem; border-radius: 999px; font-size: .9rem; font-weight: 600; white-space: nowrap; }
+.pager { display: flex; gap: 1rem; align-items: center; justify-content: center; margin: 1rem 0; }
+.msg { padding: .75rem 1rem; background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; }
+.msg.error { background: #fee2e2; border-color: #fca5a5; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1rem; }
+.grid section { background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; padding: 0 1rem 1rem; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; }
+dl { margin: 0; } .field { display: flex; gap: .5rem; padding: .2rem 0; } dt { width: 11rem; color: #6b7280; flex: none; } dd { margin: 0; }
+.timeline { list-style: none; padding: 0; border-left: 3px solid #93c5fd; margin-left: .5rem; }
+.timeline li { display: flex; gap: 1.5rem; padding: .5rem 0 .5rem 1rem; }
+.when { width: 11rem; flex: none; font-variant-numeric: tabular-nums; }

@@ -1,0 +1,23 @@
+# secrets
+.env
+*.env.local
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# ui
+node_modules/
+dist/
+# local data: embedded postgres (pgserver), runtime logs, dumps, parity reports
+pgdata/
+.pgdata/
+.pgdata-*/
+.run/
+backups/
+parity-reports/
+*.log
+# raw probe captures (may hold headers)
+tools/probe/out/

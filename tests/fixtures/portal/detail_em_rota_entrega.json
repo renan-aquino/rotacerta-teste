@@ -1,0 +1,56 @@
+{
+  "codigo_rastreio": "RCNPE0IIS4S9",
+  "nota_fiscal": "588557",
+  "pedido_cliente": "PED-308771",
+  "destinatario": {
+    "nome": "Materiais de Construção Caldeira Ltda.",
+    "cidade": "Bauru",
+    "uf": "SP"
+  },
+  "origem": {
+    "cidade": "Campinas",
+    "uf": "SP"
+  },
+  "peso_kg": 125.97,
+  "volumes": 16,
+  "valor_mercadoria": 17305.53,
+  "valor_frete": 619.94,
+  "status": "em_rota_entrega",
+  "previsao_entrega": "2026-12-11",
+  "entregue_em": null,
+  "criado_em": "2026-12-07T16:02:43-03:00",
+  "atualizado_em": "2026-12-07T17:06:07-03:00",
+  "ultima_ocorrencia": {
+    "tipo": "saiu_para_entrega",
+    "descricao": "Objeto saiu para entrega ao destinatário",
+    "local": "Bauru/SP",
+    "ocorrido_em": "2026-12-07T17:06:07-03:00"
+  },
+  "canal_venda": "representante",
+  "ocorrencias": [
+    {
+      "tipo": "entrega_registrada",
+      "descricao": "Entrega registrada no sistema da transportadora",
+      "local": "Unidade Campinas/SP",
+      "ocorrido_em": "2026-12-07T16:02:43-03:00"
+    },
+    {
+      "tipo": "coleta_realizada",
+      "descricao": "Coleta realizada no remetente",
+      "local": "Unidade Campinas/SP",
+      "ocorrido_em": "2026-12-07T16:23:30-03:00"
+    },
+    {
+      "tipo": "saida_filial",
+      "descricao": "Objeto em transferência para a unidade de destino",
+      "local": "Unidade Campinas/SP",
+      "ocorrido_em": "2026-12-07T16:45:14-03:00"
+    },
+    {
+      "tipo": "saiu_para_entrega",
+      "descricao": "Objeto saiu para entrega ao destinatário",
+      "local": "Bauru/SP",
+      "ocorrido_em": "2026-12-07T17:06:07-03:00"
+    }
+  ]
+}

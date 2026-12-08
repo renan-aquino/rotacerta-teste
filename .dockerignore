@@ -1,0 +1,16 @@
+# Keep the build context small and secret-free (the image only needs backend/, db/migrations/, ui/)
+.git
+.env
+.venv
+.pgdata
+.pgdata-*
+.run
+backups
+parity-reports
+.ruff_cache
+.pytest_cache
+**/__pycache__
+**/node_modules
+ui/dist
+tests
+tools
